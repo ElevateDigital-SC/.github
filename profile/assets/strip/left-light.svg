@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="142.57" height="100" viewBox="0 0 142.5730000000001 100" role="img" aria-label="">
+
+<defs>
+  <linearGradient id="ground" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1280" y2="0">
+    <stop offset="0" stop-color="#ffffff"/>
+    <stop offset="1" stop-color="#e8f4fb"/>
+  </linearGradient>
+  <linearGradient id="fadeDown" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#fff" stop-opacity="0.9"/>
+    <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </linearGradient>
+  <mask id="fade"><rect width="1280" height="100" fill="url(#fadeDown)"/></mask>
+  <clipPath id="card"><path d="M0 0 L1280 0 L1280 86 A14 14 0 0 1 1266 100 L14 100 A14 14 0 0 1 0 86 Z"/></clipPath>
+</defs>
+<g clip-path="url(#card)"><rect width="1280" height="100" fill="url(#ground)"/></g>
+<path fill="none" stroke="#cfe2ee" d="M0.5 0 L0.5 86 A13.5 13.5 0 0 0 14 99.5 L1266 99.5 A13.5 13.5 0 0 0 1279.5 86 L1279.5 0"/><g mask="url(#fade)"></g>
+</svg>
